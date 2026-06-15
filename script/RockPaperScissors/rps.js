@@ -30,7 +30,7 @@ function playRound(humanChoice, computerChoice){
         (humanChoice === "Paper" && computerChoice === "Rock") ||
         (humanChoice === "Scissors" && computerChoice === "Paper")
     ) {
-        humanScore++; // Soma os pontos ANTES do return
+        humanScore++; 
         return "Human Wins";
     } else {
         computerScore++; 
